@@ -1,0 +1,435 @@
+/* Reset y configuración base */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Página */
+body {
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    background: linear-gradient(135deg, #f2f6fa, #dfeaf5);
+    color: #333;
+    min-height: 100vh;
+}
+
+header {
+    background-color: #15293e;
+    color: white;
+    padding: 15px 30px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.logo {
+    font-size: 1.6rem;
+    font-weight: bold;
+}
+
+.sesion {
+    font-size: 0.95rem;
+}
+
+.sesion a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    margin-left: 5px;
+}
+
+.sesion a:hover {
+    text-decoration: underline;
+}
+
+/* Contenido principal */
+body > p,
+nav,
+body > a {
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Bienvenida */
+body > p:first-of-type {
+    margin-top: 50px;
+    text-align: center;
+    font-size: 2rem;
+    color: #15293e;
+    font-weight: bold;
+}
+
+body > p:nth-of-type(2) {
+    margin-top: 15px;
+    margin-bottom: 30px;
+    text-align: center;
+    font-size: 1.2rem;
+    color: #555;
+}
+
+/* Menú */
+.menu {
+    list-style: none;
+}
+
+.menu li {
+    margin-bottom: 20px;
+}
+
+/* Tarjetas */
+.menu a {
+    display: block;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #15293e;
+    font-size: 1.1rem;
+    font-weight: 600;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+
+.menu a:hover {
+    transform: translateY(-4px);
+    background-color: #15293e;
+    color: white;
+}
+
+/* Botón acceso */
+body > a {
+    display: block;
+    max-width: 350px;
+    text-align: center;
+    margin-top: 40px;
+    padding: 14px;
+    background-color: #1b6ca8;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+    transition: 0.3s;
+}
+
+body > a:hover {
+    background-color: #15293e;
+    transform: scale(1.03);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+
+    body > p:first-of-type {
+        font-size: 1.6rem;
+    }
+
+    .menu a {
+        font-size: 1rem;
+    }
+
+    nav,
+    body > a {
+        width: 90%;
+    }
+}
+
+/* Cabecera superior azul marino oscuro */
+.cabecera-principal {
+    background-color: #15293e;
+    color: #ffffff;
+    padding: 12px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cabecera-principal .marca {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 1.2rem;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+.cabecera-principal .info-sesion {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 0.95rem;
+}
+
+.cabecera-principal a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.cabecera-principal a:hover {
+    text-decoration: underline;
+}
+
+/* Barra de navegación secundaria */
+.menu-navegacion {
+    background-color: #eaf2f8;
+    border-bottom: 1px solid #d0e1ee;
+    padding: 10px 24px;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 0.95rem;
+    color: #1b6ca8;
+}
+
+.menu-navegacion a {
+    color: #1b6ca8;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.menu-navegacion a:hover,
+.menu-navegacion a.activo {
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+.menu-navegacion .separador {
+    margin: 0 8px;
+    color: #88a8c3;
+}
+
+/* Contenedor principal de cada pantalla */
+.contenedor {
+    max-width: 900px;
+    padding: 28px 36px;
+}
+
+h1, h2 {
+    font-size: 1.15rem;
+    font-weight: normal;
+    margin-bottom: 20px;
+    color: #000000;
+}
+
+p {
+    margin-bottom: 16px;
+}
+
+/* Formularios (Login, Filtros, Nueva Reserva) */
+.grupo-formulario {
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.grupo-formulario label {
+    width: 175px;
+    display: inline-block;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="date"],
+input[type="time"],
+input[type="number"],
+select {
+    font-family: inherit;
+    font-size: 0.95rem;
+    padding: 4px 8px;
+    border: 1px solid #888888;
+    background-color: #ffffff;
+    color: #111111;
+    min-width: 210px;
+}
+
+input[type="number"] {
+    min-width: 70px;
+    width: 70px;
+}
+
+/* Filtros en línea (Pantalla Salas disponibles) */
+.formulario-filtros {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.formulario-filtros .campo-inline {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.formulario-filtros input,
+.formulario-filtros select {
+    min-width: auto;
+}
+
+/* Botones y enlaces con aspecto de botón [ Texto ] */
+button,
+.boton {
+    display: inline-block;
+    font-family: inherit;
+    font-size: 0.95rem;
+    background-color: #f4f4f4;
+    color: #111111;
+    border: 1px solid #777777;
+    padding: 4px 12px;
+    text-decoration: none;
+    cursor: pointer;
+    margin-right: 8px;
+}
+
+button:hover,
+.boton:hover {
+    background-color: #e2e2e2;
+}
+
+.acciones-formulario {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+/* Tablas (Salas disponibles y Mis reservas) */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 14px;
+    margin-bottom: 22px;
+}
+
+th, td {
+    text-align: left;
+    padding: 10px 8px;
+    border-bottom: 1px solid #cccccc;
+    vertical-align: middle;
+}
+
+th {
+    font-weight: normal;
+    border-bottom: 1px solid #888888;
+}
+
+/* Mensajes de estado, errores y avisos */
+.mensaje-error {
+    color: #b00020;
+    margin-top: 14px;
+    margin-bottom: 14px;
+}
+
+.mensaje-exito {
+    color: #155724;
+    background-color: #f1f8f3;
+    border: 1px solid #c3e6cb;
+    padding: 8px 12px;
+    margin: 14px 0;
+}
+
+.aviso-sesion {
+    margin-top: 24px;
+    color: #333333;
+    font-size: 0.9rem;
+}
+
+.texto-no-disponible {
+    color: #555555;
+}
+
+/* Pantalla de login */
+
+.login-contenedor {
+    max-width: 420px;
+    margin: 80px auto;
+    padding: 30px;
+    border: 1px solid #d0e1ee;
+    background-color: #ffffff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.login-contenedor h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #15293e;
+}
+
+.login-contenedor .grupo-formulario {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    margin-bottom: 15px;
+}
+
+.login-contenedor label {
+    width: auto;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.login-contenedor input[type="text"],
+.login-contenedor input[type="password"] {
+    width: 100%;
+    min-width: auto;
+    padding: 10px;
+}
+
+.login-contenedor button {
+    width: 100%;
+    background-color: #15293e;
+    color: white;
+    border: none;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+.login-contenedor button:hover {
+    background-color: #1b3d5d;
+}
+
+.login-contenedor .mensaje-error {
+    text-align: center;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.login-contenedor .grupo-formulario.recordar {
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+}
+
+.login-contenedor .grupo-formulario.recordar label {
+    width: auto;
+    margin: 0;
+}
+
+.login-contenedor .grupo-formulario.recordar input[type="checkbox"] {
+    width: auto;
+    min-width: auto;
+}
+
+.acciones-formulario {
+    text-align: center;
+    margin-top: 20px;
+}
+.acciones-formulario a {
+    display: inline-block;
+    padding: 12px 20px;
+    background-color: #1b6ca8;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.acciones-formulario a:hover {
+    background-color: #15293e;
+    transform: translateY(-2px);
+}
