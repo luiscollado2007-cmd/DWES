@@ -1,3 +1,40 @@
+<?php
+session_start();
+
+$usuarios = [
+    "ana" => ["nombre" => "Ana", "password" => "1234"],
+    "luis" => ["nombre" => "Luis", "password" => "abcd"],
+];
+
+$error = "";
+
+if ($_SERVER["REQUEST_METHOD"] === "POST") {
+
+    $usuario = $_POST["username"];
+    $contraseña = $_POST["password"];
+
+    if (isset($usuarios[$usuario]) && $usuarios[$usuario]["password"] === $contraseña) {
+
+        $_SESSION["usuario"] = $usuarios[$usuario]["nombre"];
+        if(isset($_POST["opcion"])) {
+            setcookie("usuario", $usuario, time() + (30*24*60*60));
+        } else {
+            setcookie("usuario", "", time() - 3600);
+        }
+        header("Location: index.php");
+        exit();
+
+    } else {
+        $error = "Usuario o contraseña incorrectos";
+    }
+}
+    if(isset($_COOKIE["usuario"])) {
+        $usuario = $_COOKIE["usuario"];
+    } else {
+        $usuario = "";
+    }
+    
+?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -12,7 +49,10 @@
     </header>
     <div class="login-contenedor">
         <h1>Acceso a la gestión de salas</h1>
-        <form action="index.php" method="post">
+        <?php if (!empty($error)) {
+            echo "<p style='color:red;'>$error</p>";
+        } ?>
+        <form action="" method="post">
             <div class="grupo-formulario">
             <label for="username">Usuario:</label>
             <input type="text" id="username" name="username" required>
@@ -36,3 +76,4 @@
     </div>
 </body>
 </html>
+
